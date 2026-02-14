@@ -1,5 +1,10 @@
 # 💫 About Me:
-I am working at Cointab Software a FinTech SAAS Startup<br>I know Jenkins-CICD, kubernetes, Terreafom
+DevOps Engineer | Cloud & Automation | Reliability & Monitoring
+
+I work on building and maintaining reliable infrastructure, automating deployments, and improving observability in production systems.
+
+Currently focused on Kubernetes, Infrastructure as Code, CI/CD automation, and monitoring stacks.
+
 
 
 ## 🌐 Socials:
