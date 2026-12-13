@@ -1,5 +1,5 @@
 # 💫 About Me:
-DevOps Engineer | Cloud & Automation | Reliability & Monitoring
+Bridging Development and Operations | Passionate About Scaling & Orchestrating Production Applications with DevOps
 
 I work on building and maintaining reliable infrastructure, automating deployments, and improving observability in production systems.
 
